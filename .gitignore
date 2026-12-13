@@ -1,0 +1,13 @@
+# Временные файлы и логи
+~$*
+**/catboost_info/
+__pycache__/
+.ipynb_checkpoints/
+
+# Архивы и дубликаты (копия solution/ внутри submission/, презентация лежит в presentation/)
+*.zip
+submission/solution/
+submission/presentation.pptx
+
+# Данные организаторов: не публикуем; путь к ним задаётся в DATA в solution/solutionProcess.ipynb
+data/
